@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Engineer - Transform Your Body, Engineer Your Future</title>
+    <meta name="description" content="Premium fitness center with state-of-the-art equipment, expert trainers, and personalized workout plans. Join Body Engineer today!">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="logo">Body Engineer</h1>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#trainers" class="nav-link">Trainers</a>
+                <a href="#plans" class="nav-link">Plans</a>
+                <a href="#login" class="nav-link">Login/Signup</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="btn-primary">Join Now</button>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">Transform Your Body<br><span class="text-gradient">Engineer Your Future</span></h1>
+                <p class="hero-subtitle">Join Body Engineer and unlock your potential with world-class facilities, expert trainers, and personalized fitness programs designed to help you achieve extraordinary results.</p>
+                <div class="hero-buttons">
+                    <button class="btn-hero">Start Your Journey</button>
+                    <button class="btn-secondary">Take a Tour</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Active Members</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Expert Trainers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Access</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About <span class="text-gradient">Body Engineer</span></h2>
+                <p>We're more than just a gym - we're your partner in building a stronger, healthier, and more confident version of yourself.</p>
+            </div>
+
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">💪</div>
+                    <h3>Strength Training</h3>
+                    <p>State-of-the-art weight equipment and free weights for all fitness levels</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">❤</div>
+                    <h3>Cardio Zone</h3>
+                    <p>Latest treadmills, ellipticals, and bikes with entertainment systems</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">⚡</div>
+                    <h3>CrossFit Area</h3>
+                    <p>Dedicated space for high-intensity functional fitness workouts</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🎯</div>
+                    <h3>Yoga Studio</h3>
+                    <p>Peaceful environment for yoga, meditation, and flexibility training</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">👥</div>
+                    <h3>Group Classes</h3>
+                    <p>Zumba, HIIT, spinning, and other energizing group fitness classes</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">📅</div>
+                    <h3>Personal Training</h3>
+                    <p>One-on-one sessions with certified personal trainers</p>
+                </div>
+            </div>
+
+            <div class="benefits-section">
+                <h3>Membership <span class="text-gradient">Benefits</span></h3>
+                <div class="benefits-grid">
+                    <div class="benefit-item">• 24/7 Access to Premium Equipment</div>
+                    <div class="benefit-item">• Complimentary Fitness Assessment</div>
+                    <div class="benefit-item">• Personal Training Sessions</div>
+                    <div class="benefit-item">• Nutrition Guidance & Meal Plans</div>
+                    <div class="benefit-item">• Group Fitness Classes Included</div>
+                    <div class="benefit-item">• Modern Locker Rooms & Showers</div>
+                    <div class="benefit-item">• Free Parking Available</div>
+                    <div class="benefit-item">• Member-Only Events & Challenges</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="text-gradient">Gallery</span></h2>
+                <p>Take a virtual tour of our premium facilities and see what makes Body Engineer the perfect place to achieve your fitness goals.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="Facilities">
+                    <img src="facilities.png" alt="Modern gym interior" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Facilities</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="Strength Training">
+                    <img src="training.png" alt="Weight training area" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Strength Training</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="Cardio">
+                    <img src="cardio.png" alt="Cardio zone" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Cardio</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="CrossFit">
+                    <img src="crossfit.png" alt="CrossFit area" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">CrossFit</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="Yoga">
+                    <img src="yoga.png" alt="Yoga studio" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Yoga</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="Group Classes">
+                    <img src="classes.png" alt="Group fitness class" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Group Classes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our <span class="text-gradient">Expert Trainers</span></h2>
+                <p>Our certified fitness professionals are here to guide, motivate, and support you every step of the way.</p>
+            </div>
+
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <img src="t1.jpg" alt="Marcus Johnson" class="trainer-image" />
+                    <div class="trainer-rating">⭐⭐⭐⭐⭐ 4.9</div>
+                    <h3>Marcus Johnson</h3>
+                    <p class="trainer-title">Senior Personal Trainer</p>
+                    <p class="trainer-bio">Former competitive bodybuilder with expertise in muscle building and strength development.</p>
+                    <div class="trainer-experience">🕒 8 Years Experience</div>
+                    <div class="trainer-certs">🏆 NASM-CPT, CSCS</div>
+                    <div class="trainer-specialties">
+                        <span>Strength Training</span>
+                        <span>Bodybuilding</span>
+                        <span>Sports Performance</span>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <img src="t2.jpg" alt="Sarah Martinez" class="trainer-image" />
+                    <div class="trainer-rating">⭐⭐⭐⭐⭐ 4.8</div>
+                    <h3>Sarah Martinez</h3>
+                    <p class="trainer-title">Fitness Specialist</p>
+                    <p class="trainer-bio">Passionate about holistic fitness combining strength training with mindfulness.</p>
+                    <div class="trainer-experience">🕒 6 Years Experience</div>
+                    <div class="trainer-certs">🏆 ACE-CPT, RYT-200</div>
+                    <div class="trainer-specialties">
+                        <span>HIIT</span>
+                        <span>Yoga</span>
+                        <span>Weight Loss</span>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <img src="t3.jpg" alt="David Chen" class="trainer-image" />
+                    <div class="trainer-rating">⭐⭐⭐⭐⭐ 4.9</div>
+                    <h3>David Chen</h3>
+                    <p class="trainer-title">CrossFit Coach</p>
+                    <p class="trainer-bio">Elite CrossFit athlete turned coach, specializing in functional movements.</p>
+                    <div class="trainer-experience">🕒 7 Years Experience</div>
+                    <div class="trainer-certs">🏆 CF-L2, USAW-L1</div>
+                    <div class="trainer-specialties">
+                        <span>CrossFit</span>
+                        <span>Functional Training</span>
+                        <span>Olympic Lifting</span>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <img src="t4.jpg" alt="Lisa Thompson" class="trainer-image" />
+                    <div class="trainer-rating">⭐⭐⭐⭐⭐ 4.7</div>
+                    <h3>Lisa Thompson</h3>
+                    <p class="trainer-title">Wellness Coach</p>
+                    <p class="trainer-bio">Registered nutritionist focusing on sustainable lifestyle changes.</p>
+                    <div class="trainer-experience">🕒 5 Years Experience</div>
+                    <div class="trainer-certs">🏆 NASM-CNC, FNS</div>
+                    <div class="trainer-specialties">
+                        <span>Nutrition</span>
+                        <span>Recovery</span>
+                        <span>Lifestyle Coaching</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trainer-cta">
+                <h3>Ready to Start Training?</h3>
+                <p>Book a complimentary consultation with one of our expert trainers today.</p>
+                <button class="btn-hero">Book Free Consultation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login/Signup Section -->
+    <section id="login" class="login">
+        <div class="container">
+            <div class="section-header">
+                <h2>Member <span class="text-gradient">Login/Signup</span></h2>
+                <p>Access your account or create a new one to manage your membership, book classes, and track your progress.</p>
+            </div>
+            <div class="login-container">
+                <!-- Login Form -->
+                <form id="loginForm" class="login-form">
+                    <h3>Sign In</h3>
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+                        <input type="email" id="login-email" name="email" required aria-describedby="login-email-error">
+                        <span id="login-email-error" class="error-message">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" name="password" required aria-describedby="login-password-error">
+                        <span id="login-password-error" class="error-message">Please enter your password.</span>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                    <button type="submit" class="btn-hero">Login</button>
+                    <p class="form-toggle">Don't have an account? <a href="#" id="showSignup">Sign Up</a></p>
+                </form>
+                <!-- Signup Form -->
+                <form id="signupForm" class="signup-form hidden">
+                    <h3>Create Account</h3>
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" name="name" required aria-describedby="signup-name-error">
+                        <span id="signup-name-error" class="error-message">Please enter your full name.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" name="email" required aria-describedby="signup-email-error">
+                        <span id="signup-email-error" class="error-message">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" name="password" required aria-describedby="signup-password-error">
+                        <span id="signup-password-error" class="error-message">Password must be at least 6 characters.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-confirm-password">Confirm Password</label>
+                        <input type="password" id="signup-confirm-password" name="confirm-password" required aria-describedby="signup-confirm-password-error">
+                        <span id="signup-confirm-password-error" class="error-message">Passwords do not match.</span>
+                    </div>
+                    <button type="submit" class="btn-hero">Sign Up</button>
+                    <p class="form-toggle">Already have an account? <a href="#" id="showLogin">Sign In</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">Body Engineer</h3>
+                    <p>Transform your body and engineer your future with our state-of-the-art facilities and expert guidance.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📺</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#trainers">Trainers</a></li>
+                        <li><a href="#plans">Membership Plans</a></li>
+                        <li><a href="#login">Login/Signup</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <p>Khote Nagar Stop <br> Jalgaon, 425001<br>Jalgaon, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <a href="tel:9359748507">+9359748507</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+                            <a href="mailto:bhushanware935@gmail.com">bhushanware935@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Operating Hours</h4>
+                    <div class="operating-hours">
+                        <div class="hours-item">
+                            <p><strong>Monday - Friday</strong></p>
+                            <p>5:00 AM - 11:00 PM</p>
+                        </div>
+                        <div class="hours-item">
+                            <p><strong>Saturday</strong></p>
+                            <p>6:00 AM - 10:00 PM</p>
+                        </div>
+                        <div class="hours-item">
+                            <p><strong>Sunday</strong></p>
+                            <p>7:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Body Engineer Gym. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="Gallery image">
+            <button class="lightbox-close" id="lightboxClose">✕</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
